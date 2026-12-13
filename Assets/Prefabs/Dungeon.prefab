@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8537047704688870039
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 641666332723222906}
+  - component: {fileID: 8787650986422138960}
+  - component: {fileID: 7700721231607144768}
+  m_Layer: 0
+  m_Name: Dungeon
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &641666332723222906
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8537047704688870039}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8787650986422138960
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8537047704688870039}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7613ba12fb9b3d07bbc579cb45d04bb6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DungeonLayout
+  dm: {fileID: 7700721231607144768}
+  visibleTiles: 8.2
+  tilePrefab: {fileID: 5896463387867654463, guid: 49b58589652266b6f8cb81dc509d89cf, type: 3}
+  playerTokenPrefab: {fileID: 8794565558226142558, guid: c7d9c7ac7c162bb66be09182e88cb3be, type: 3}
+  monsterTokenPrefab: {fileID: 2800128867585065757, guid: c4136ade6aad7eb929f90d1ada206664, type: 3}
+  sceneryTokenPrefab: {fileID: 8945122885311194594, guid: 98389b4f4d6da3a84aadceeb1ed1082c, type: 3}
+  wallTokenPrefab: {fileID: 1733755054700930232, guid: e1768e6459212f5918e1283fea066862, type: 3}
+  torchTokenPrefab: {fileID: 8885878382084317375, guid: 7474c77906b7cbd3e94f6eaada598d9a, type: 3}
+  damageTokenPrefab: {fileID: 9221525896076278737, guid: 515f5e97d790b5b52a384a2cf21eaf35, type: 3}
+  diggingTokenPrefab: {fileID: 6444949291670714173, guid: 1a445ffbb57e4cc17832c3b032424579, type: 3}
+  explosionTokenPrefab: {fileID: 3852135304046446560, guid: f976a63cbfb52059f81f65124bb97e1d, type: 3}
+  effectTokenPrefab: {fileID: 5596026221928217679, guid: cc5fe5e1f53fee79589ca06623accc82, type: 3}
+  game: {fileID: 0}
+  rows: 0
+  cols: 0
+  totalGems: 0
+  movingToken: {fileID: 0}
+--- !u!114 &7700721231607144768
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8537047704688870039}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50734a87a53f7ec7c99448c3303b8745, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DarknessManager
+  dungeon: {fileID: 8787650986422138960}
+  flickerRatio: 15
+  minTorchIntensity: 0.5
+  maxTorchIntensity: 0.74
